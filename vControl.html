@@ -90,8 +90,35 @@ shnwnw@Shnwnw:~$ nano utils/math_utils.py</pre>
 <pre>def add(a, b):
   return a + b</pre>
   <h3>Code</h3>
-  <pre>shnwnw@Shnwnw:~$ git switch master</pre>
-	</div>
+  <pre>shnwnw@Shnwnw:~$ git switch master
+shnwnw@Shnwnw:~$ git merge feature-math
+shnwnw@Shnwnw:~$ nano README.md
+shnwnw@Shnwnw:~$ git add README.md
+shnwnw@Shnwnw:~$ git restore --staged README.md
+shnwnw@Shnwnw:~$ git restore --worktree README.md</pre>
+<h3>Explanation</h3>
+<p>--staged restores the last commit in the staging area
+--worktree restores the last staging area to the directory
+rm --cashed removes a file from staging area</p>
+<h3>Code</h3>
+<pre>shnwnw@Shnwnw:~$ nano .git/info/exclude </pre>
+<h3>exclude</h3>
+<pre>log</pre>
+<h3>Code<h3>
+<pre>shnwnw@Shnwnw:~$ git log --all --oneline --graph</pre>
+<h3>Output</h3>
+<pre>* 474a437 (HEAD -> master) last
+*   734c2bf (feature-math) Merge branch 'feature-math' merging files
+|\  
+| * e7344d6 task
+| * e61c9d9 task
+| * f1b9cd7 adding Features
+* | 6668615 task
+|/  
+* 8601fec before step 4
+* e4fa5cd i added the terminal code file
+* f497379 Initial project structure</pre>
+</div>
 
   </div>
 </body>
