@@ -52,8 +52,37 @@ shnwnw@Shnwnw:~$ cd vControl
 shnwnw@Shnwnw:~$ git init
 shnwnw@Shnwnw:~$ touch main.py README.md
 shnwnw@Shnwnw:~$ mkdir log utils
-shnwnw@Shnwnw:~$ touch log/debug.log utils/math_utils.py</pre>
+shnwnw@Shnwnw:~$ touch log/debug.log utils/math_utils.py
+shnwnw@Shnwnw:~$ git config --global core.editor "code --wait"
+shnwnw@Shnwnw:~$ git config --global alias.st "log --all --oneline"
+shnwnw@Shnwnw:~$ git commit -m "Initial project structure"
+shnwnw@Shnwnw:~$ cd .git/object/f4
+shnwnw@Shnwnw:~$ git cat-file -p f497379aba5e30de7f2f6933722c6611e4135150</pre>
+<h3>Output</h3>
+<pre>tree 34cb52607e8879100035ed018a27cc89e581bcaa
+author george-iot georgeshenoda@protonmail.com 1757370042 +0300
+committer george-iot georgeshenoda@protonmail.com 1757370042 +0300
 
+Initial project structure</pre>
+<h3>Code<h3>
+<pre>shnwnw@Shnwnw:~$ git cat-file -p 34cb52607e8879100035ed018a27cc89e581bcaa</pre>
+<h3>Output</h3>
+<pre>100644 blob e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	README.md
+100644 blob e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	main.py
+040000 tree 8af8210a0ad9f3e2a137eee5dffcf551c141fcb1	utils</pre>
+<h3>Code</h3>
+<pre>shnwnw@Shnwnw:~$ mkdir log
+shnwnw@Shnwnw:~$ touch log/debug.log
+shnwnw@Shnwnw:~$ nano .gitignore</pre>
+<h3>.gitignore</h3>
+<pre>log</pre>
+<h3>Code</h3>
+<pre>shnwnw@Shnwnw:~$ git status</pre>
+<h3>Output</h3>
+<pre>Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	.gitignore</pre>
+	<h3>Code</h3>
 	</div>
 
   </div>
